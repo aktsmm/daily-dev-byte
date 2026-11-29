@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-11-29",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 4953は、偽造した送信元IPアドレスのTCP RSTセグメントで接続を強制切断させるRSTスプーフィング攻撃を解説しています。この攻撃はBGPルーター間のTCPセッションを落とす恐れがあり、経路情報の交換を止める障害要因として問題視されました。",
+      "joke": "ルーターの接続が切れて、ルーティンが崩れた。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc4953.txt",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7250110271",
+      "createdAt": "2026-11-29T03:32:33Z"
+    },
+    {
       "date": "2026-11-28",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、1954年11月28日に、初期のFORTRANユーザープログラムの開発者の一人ハーバート・ブライト氏が67歳で亡くなりました。同氏は暗号によるデータ保護を推進し、AT&T研究所の研究技術者やACMの役員も務めました。",
@@ -1012,5 +1021,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 113
+  "generatedCount": 114
 }
