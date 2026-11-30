@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-11-30",
+      "category": "最近のGitHubアップデート",
+      "fact": "GitHubは2026年11月23日、Issueにステータスを設定できる機能と、リポジトリのボードレイアウトをパブリックプレビューで公開しました。ステータスでの絞り込みや、ドラッグ操作によるステータス更新もできます。",
+      "joke": "ボードでIssueを眺めていたら、ボーッとしてしまった。",
+      "sourceUrl": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7268375560",
+      "createdAt": "2026-11-30T03:59:44Z"
+    },
+    {
       "date": "2026-11-29",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 4953は、偽造した送信元IPアドレスのTCP RSTセグメントで接続を強制切断させるRSTスプーフィング攻撃を解説しています。この攻撃はBGPルーター間のTCPセッションを落とす恐れがあり、経路情報の交換を止める障害要因として問題視されました。",
@@ -1021,5 +1030,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 114
+  "generatedCount": 115
 }
