@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-01",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、W.W.チャンドラーは1913年12月1日にイングランドのブリッジポートで生まれました。電話技術者として郵便局研究部門で働き、戦時中はブレッチリー・パークで暗号解読に使われたコロッサスの設置と保守を担当しました。",
+      "joke": "コロッサスのおかげで、暗号がころっと解けた。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/1/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7309783954",
+      "createdAt": "2026-12-01T11:32:27Z"
+    },
+    {
       "date": "2026-11-30",
       "category": "最近のGitHubアップデート",
       "fact": "GitHubは2026年11月23日、Issueにステータスを設定できる機能と、リポジトリのボードレイアウトをパブリックプレビューで公開しました。ステータスでの絞り込みや、ドラッグ操作によるステータス更新もできます。",
@@ -1030,5 +1039,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 115
+  "generatedCount": 116
 }
