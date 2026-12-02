@@ -3,6 +3,24 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-03",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 5961は、TCPのブラインド・インウィンドウ攻撃への耐性を高める文書です。4つ組を推測した攻撃者がシーケンス番号を当て、RSTやSYN、データを注入すると、接続切断やデータ破損を招く恐れがあると説明しています。",
+      "joke": "接続が切れて、セツゾクがセツナくなった。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc5961.html",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7353910509",
+      "createdAt": "2026-12-02T18:04:08Z"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "GitHub/Gitトリビア",
+      "fact": "git switch --orphan <新ブランチ名> は、親コミットを持たない未誕生(unborn)のブランチを新しく作って切り替えます。このとき追跡中のファイルはすべて作業ツリーから取り除かれるため、既存の履歴と切り離した新しい系列を始めるときに使えます。",
+      "joke": "親のいないブランチを作ったら、おやおやと驚いた。",
+      "sourceUrl": "https://git-scm.com/docs/git-switch",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7345666742",
+      "createdAt": "2026-12-02T12:39:15Z"
+    },
+    {
       "date": "2026-12-01",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、W.W.チャンドラーは1913年12月1日にイングランドのブリッジポートで生まれました。電話技術者として郵便局研究部門で働き、戦時中はブレッチリー・パークで暗号解読に使われたコロッサスの設置と保守を担当しました。",
@@ -1039,5 +1057,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 116
+  "generatedCount": 118
 }
