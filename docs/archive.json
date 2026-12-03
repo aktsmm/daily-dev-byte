@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-04",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、1985年12月4日、サンディエゴ・スーパーコンピュータ・センターでCray X-MP/48が稼働を開始しました。並列処理により毎秒4億2000万回の浮動小数点演算で動作し、映画向けのコンピュータグラフィックス生成などに使われました。",
+      "joke": "スパコンの計算が速すぎて、答えがスパッと出た。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/4/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7393638429",
+      "createdAt": "2026-12-03T22:01:48Z"
+    },
+    {
       "date": "2026-12-03",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 5961は、TCPのブラインド・インウィンドウ攻撃への耐性を高める文書です。4つ組を推測した攻撃者がシーケンス番号を当て、RSTやSYN、データを注入すると、接続切断やデータ破損を招く恐れがあると説明しています。",
@@ -1057,5 +1066,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 118
+  "generatedCount": 119
 }
