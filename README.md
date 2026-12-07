@@ -119,7 +119,9 @@ AI を使わない補助ワークフローが、配信の停止と重複を検�
 | watchdog | `.github/workflows/watchdog.yml` | 1日2回、約25時間成功がなければ配信を起動。30分以上止まった実行はキャンセル |
 | heal-on-failure | `.github/workflows/heal-on-failure.yml`（判定は `.github/scripts/classify-failure.js`） | 失敗ログに実際の拒否行（`tool denial N/5`）があれば**セーフモード**（`safe_mode=true`、シェル不使用）で再実行。それ以外は1回だけ再実行。再実行も尽きたらアラート Issue を1件作成 |
 | アーカイブ保険 | `publish-daily-dev-byte-archive.yml` | 配信完了後に加え、1日3回の定期実行でも `archive.json` を再同期 |
+| 恒久障害の判定 | `.github/scripts/classify-failure.js` | SDK protocol mismatch やモデル別名の解決失敗は再実行しても直らないため、再試行せず即アラート Issue を作成 |
 | 重複検知 | `.github/scripts/check-duplicates.js` | 公開後に最新の投稿を過去の全件と比較し、事実の文章またはダジャレが近ければ Issue を作成（事後通知。投稿自体は止めない） |
+| gh-aw 再コンパイル | `.github/workflows/recompile-gh-aw.yml` | 週1回、最新の gh-aw で lock を再生成し、差分があれば PR を作成。lock は Copilot CLI/SDK のバージョンを固定しているため、実行環境が先に更新されると配信が止まる（SDK protocol mismatch）のを防ぐ。マージ前に PR ブランチで手動実行して確認する |
 | CI | `.github/workflows/ci.yml` | PR / main への push でテストを実行（配色の WCAG AA コントラスト、許可シェルコマンドとプロンプトの整合も検査） |
 
 ### 障害時の確認手順

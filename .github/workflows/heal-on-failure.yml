@@ -51,7 +51,7 @@ jobs:
           open=$(gh issue list --state open --search "\"$title\" in:title" --json number -q 'length')
           if [ "${open:-0}" = "0" ]; then
             gh issue create --title "$title" \
-              --body "The publisher failed again after an automatic retry: $RUN_URL"
+              --body "The publisher failed and no automatic retry can fix it (for example an SDK protocol mismatch; recompile with the latest gh-aw via the Recompile workflow): $RUN_URL"
           else
             echo "alert issue already open"
           fi
