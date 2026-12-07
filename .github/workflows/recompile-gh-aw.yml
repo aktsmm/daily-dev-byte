@@ -1,0 +1,54 @@
+name: Recompile with latest gh-aw
+
+# No AI. The compiled lock pins the Copilot CLI and SDK versions. When the
+# Copilot runtime moves ahead of the pinned SDK the publisher fails before it
+# writes anything (e.g. "SDK protocol version mismatch"). This recompiles with
+# the newest gh-aw once a week and opens a PR when the lock changes; CI runs on
+# the PR and a human merges it.
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: recompile-gh-aw
+  cancel-in-progress: false
+
+jobs:
+  recompile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - name: Install latest gh-aw and recompile
+        run: |
+          gh extension install github/gh-aw
+          gh aw --version
+          gh aw compile daily-dev-byte
+      - name: Open a PR when the lock changed
+        run: |
+          if git diff --quiet -- .github; then
+            echo "lock is up to date"
+            exit 0
+          fi
+          branch="chore/recompile-gh-aw-$(date -u +%Y%m%d)"
+          existing=$(gh pr list --state open --head "$branch" --json number -q 'length')
+          if [ "${existing:-0}" != "0" ]; then
+            echo "PR already open"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add .github
+          git commit -m "chore: recompile with latest gh-aw"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "chore: recompile with latest gh-aw" \
+            --body "Weekly recompile so the pinned Copilot CLI/SDK versions track the runtime. Verify with a manual run of the publisher on this branch before merging."

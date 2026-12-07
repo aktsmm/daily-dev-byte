@@ -182,3 +182,21 @@ test("classifyFailure picks the right recovery for each failure type", () => {
   assert.equal(classifyFailure({ event: "schedule", attempt: 2, log: "network error" }), "none");
   assert.equal(classifyFailure({ event: "schedule", attempt: 1, log: promptText }), "rerun");
 });
+
+test("permanent engine failures skip retries and alert immediately", () => {
+  const { classifyFailure } = require("../.github/scripts/classify-failure.js");
+  const mismatch = "error: SDK protocol version mismatch: SDK supports versions 3-3, but server reports version 4.";
+  assert.equal(classifyFailure({ event: "schedule", attempt: 1, log: mismatch }), "none");
+  assert.equal(classifyFailure({ event: "schedule", attempt: 1, log: "did not resolve against catalog" }), "none");
+});
+
+test("weekly gh-aw recompile workflow keeps the pinned Copilot SDK current", () => {
+  const wf = fs.readFileSync(path.join(root, ".github", "workflows", "recompile-gh-aw.yml"), "utf8");
+  assert.match(wf, /schedule:/);
+  assert.match(wf, /gh aw compile daily-dev-byte/);
+  assert.match(wf, /gh pr create/);
+});
+
+test("README mentions the recompile workflow", () => {
+  assert.ok(fs.readFileSync(path.join(root, "README.md"), "utf8").includes("recompile-gh-aw.yml"));
+});

@@ -3,8 +3,11 @@
 // Decides how the heal workflow reacts to a failed publisher run.
 // Usage: node classify-failure.js <event> <attempt> < run.log  -> prints safe|rerun|none
 const DENIAL_LINE = /tool denial \d+\/\d+/;
+// Failures that no retry can fix: they need a recompile or a human.
+const PERMANENT = /SDK protocol version mismatch|did not resolve against catalog/;
 
 function classifyFailure({ event, attempt, log }) {
+  if (PERMANENT.test(log)) return "none";
   const denied = DENIAL_LINE.test(log);
   if (denied && event === "workflow_dispatch") return "none";
   if (denied) return "safe";
@@ -24,4 +27,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { classifyFailure, DENIAL_LINE };
+module.exports = { classifyFailure, DENIAL_LINE, PERMANENT };
