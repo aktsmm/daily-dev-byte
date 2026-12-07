@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-07",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 1149は1990年4月1日に公開された文書で、IPデータグラムを鳥に運ばせる方法を定めています。16進数で印刷した紙を鳥の脚に巻き、ダクトテープで固定します。実験的な位置づけで、推奨規格ではないと明記されています。",
+      "joke": "パケットを鳥に運ばせたら、トリあえず届いた。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc1149.txt",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7471581466",
+      "createdAt": "2026-12-07T04:16:15Z"
+    },
+    {
       "date": "2026-12-04",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、1985年12月4日、サンディエゴ・スーパーコンピュータ・センターでCray X-MP/48が稼働を開始しました。並列処理により毎秒4億2000万回の浮動小数点演算で動作し、映画向けのコンピュータグラフィックス生成などに使われました。",
@@ -1065,6 +1074,6 @@
       "createdAt": "2026-07-16T00:19:43Z"
     }
   ],
-  "invalidCount": 2,
+  "invalidCount": 1,
   "generatedCount": 120
 }
