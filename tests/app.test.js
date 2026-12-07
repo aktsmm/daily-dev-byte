@@ -310,3 +310,21 @@ test("computes freshness in Asia/Tokyo days", () => {
   assert.equal(getAgeInDays("2026-10-18", now), 3);
   assert.equal(getAgeInDays("2026-10-25", now), 0);
 });
+
+test("parses a comment that gh-aw 1.2 rewrote into Markdown", () => {
+  const { parseByte, isGeneratedComment } = require("../docs/app.js");
+  const body = [
+    "FORMAT: DAILY\\_DEV\\_BYTE\\_V1",
+    "DATE: 2026-12-07",
+    "CATEGORY: 有名なバグ/障害/失敗談",
+    "FACT: RFC 1149は1990年4月1日に公開された文書で、IPデータグラムを鳥に運ばせる方法を定めています。16進数で印刷した紙を鳥の脚に巻き、ダクトテープで固定します。実験的な位置づけで、推奨規格ではないと明記されています。",
+    "JOKE: パケットを鳥に運ばせたら、トリあえず届いた。",
+    "SOURCE: [https://www.rfc-editor.org/rfc/rfc1149.txt](https://www.rfc-editor.org/rfc/rfc1149.txt)",
+    "END: DAILY\\_DEV\\_BYTE\\_V1"
+  ].join("\n");
+  assert.equal(isGeneratedComment(body), true);
+  const byte = parseByte(body);
+  assert.equal(byte.date, "2026-12-07");
+  assert.equal(byte.sourceUrl, "https://www.rfc-editor.org/rfc/rfc1149.txt");
+  assert.throws(() => parseByte(body.replace("](https://www.rfc-editor.org/rfc/rfc1149.txt)", "](https://evil.example/x)")));
+});

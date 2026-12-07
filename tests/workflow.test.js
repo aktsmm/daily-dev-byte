@@ -200,3 +200,21 @@ test("weekly gh-aw recompile workflow keeps the pinned Copilot SDK current", () 
 test("README mentions the recompile workflow", () => {
   assert.ok(fs.readFileSync(path.join(root, "README.md"), "utf8").includes("recompile-gh-aw.yml"));
 });
+
+test("check-duplicates flags a newest generated comment that never reached the archive", () => {
+  const { spawnSync } = require("node:child_process");
+  const os = require("node:os");
+  const comment = (id, date, body) => ({
+    id, created_at: `${date}T02:00:00Z`, html_url: `https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-${id}`,
+    user: { login: "github-actions[bot]", type: "Bot" }, body
+  });
+  const fact = "GitHubのCODEOWNERSは、.github/・リポジトリ直下・docs/ に置けます。複数ある場合はこの順で最初の1つだけが使われ、プルリクで自動レビュー依頼を出すには、そのPRのベースブランチ上に置かれている必要があります。";
+  const good = (d) => `FORMAT: DAILY_DEV_BYTE_V1\nDATE: ${d}\nCATEGORY: GitHub/Gitトリビア\nFACT: ${fact}\nJOKE: テストのジョーク\nSOURCE: https://docs.github.com/en/x\nEND: DAILY_DEV_BYTE_V1\n<!-- gh-aw-agentic-workflow: P, engine: copilot, id: 1, workflow_id: daily-dev-byte, run: x -->`;
+  const broken = "FORMAT: DAILY_DEV_BYTE_V1\nDATE: 2026-12-07\nbroken body\nEND: DAILY_DEV_BYTE_V1\n<!-- gh-aw-agentic-workflow: P, engine: copilot, id: 2, workflow_id: daily-dev-byte, run: x -->";
+  const file = path.join(os.tmpdir(), `ddb-${process.pid}.json`);
+  fs.writeFileSync(file, JSON.stringify([[comment(1, "2026-12-01", good("2026-12-01")), comment(2, "2026-12-07", broken)]]));
+  const result = spawnSync("node", [path.join(root, ".github/scripts/check-duplicates.js"), file], { encoding: "utf8" });
+  fs.rmSync(file, { force: true });
+  assert.equal(result.status, 1);
+  assert.match(result.stdout, /DROPPED/);
+});

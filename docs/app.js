@@ -162,11 +162,21 @@
     return { date, category, fact, joke, sourceUrl };
   }
 
-  function parseByte(body) {
-    if (typeof body !== "string") {
+  // gh-aw >= 1.2 may Markdown-format the comment: it escapes underscores and
+  // turns a bare URL into [url](url). Undo only those two rewrites so the strict
+  // contract below stays unchanged.
+  function normalizeMarkdownRewrites(body) {
+    return body
+      .replace(/\\_/g, "_")
+      .replace(/^(SOURCE: )\[(https:\/\/[^\s\]]+)\]\(\2\)\s*$/m, "$1$2")
+      .replace(/^(SOURCE: )<(https:\/\/[^\s>]+)>\s*$/m, "$1$2");
+  }
+
+  function parseByte(rawBody) {
+    if (typeof rawBody !== "string") {
       throw new Error("Comment body is not text.");
     }
-
+    const body = normalizeMarkdownRewrites(rawBody);
     const visibleStart = body.indexOf(FORMAT_LINE);
     if (visibleStart !== -1) {
       const visibleEnd = body.indexOf(END_LINE, visibleStart + FORMAT_LINE.length);
@@ -206,6 +216,7 @@
     if (typeof body !== "string") {
       return false;
     }
+    body = normalizeMarkdownRewrites(body);
 
     const hasAgentMarker =
       body.includes("<!-- gh-aw-agentic-workflow:") &&
