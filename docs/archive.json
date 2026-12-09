@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-09",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、グレース・マレー・ホッパーは1906年12月9日にニューヨークで生まれました。米海軍の少将で、ハーバードMark IIで働き、最初のコンパイラA-0やプログラミング言語COBOLの開発にも貢献しました。",
+      "joke": "ホッパーの話を聞いて、ホッとひと息ついた。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/9/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7543819842",
+      "createdAt": "2026-12-09T07:32:04Z"
+    },
+    {
       "date": "2026-12-08",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 5927は、ICMPエラーメッセージの検証が仕様上十分でなく、TCP接続に対するブラインドなリセット攻撃やスループット低下攻撃が、経路外の攻撃者にも可能になると説明する情報提供文書です。2010年7月に公開されました。",
@@ -1084,5 +1093,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 121
+  "generatedCount": 122
 }
