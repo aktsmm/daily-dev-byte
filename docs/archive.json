@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-10",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 6528は、TCPの初期シーケンス番号を予測されにくくする方法を定めています。1985年にモリスが指摘した、番号を推測して接続を偽装するオフパス攻撃への対策で、接続ごとの4つ組と秘密鍵から番号を生成します。",
+      "joke": "ハッシュで番号を作ったら、ハッシュッと守れた。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc6528.html",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7584004207",
+      "createdAt": "2026-12-10T11:09:51Z"
+    },
+    {
       "date": "2026-12-09",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、グレース・マレー・ホッパーは1906年12月9日にニューヨークで生まれました。米海軍の少将で、ハーバードMark IIで働き、最初のコンパイラA-0やプログラミング言語COBOLの開発にも貢献しました。",
@@ -1093,5 +1102,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 122
+  "generatedCount": 123
 }
