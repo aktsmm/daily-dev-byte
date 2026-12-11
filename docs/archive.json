@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-11",
+      "category": "GitHub/Gitトリビア",
+      "fact": "git rev-parse --show-prefix は、サブディレクトリから実行したときに、トップレベルディレクトリから見た現在のディレクトリの相対パスを表示します。--show-cdup は逆に、トップレベルへ戻るための ../ の並びを表示します。",
+      "joke": "サブディレクトリの話が長くて、さぶいと言われた。",
+      "sourceUrl": "https://git-scm.com/docs/git-rev-parse",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7619705143",
+      "createdAt": "2026-12-11T11:59:20Z"
+    },
+    {
       "date": "2026-12-10",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 6528は、TCPの初期シーケンス番号を予測されにくくする方法を定めています。1985年にモリスが指摘した、番号を推測して接続を偽装するオフパス攻撃への対策で、接続ごとの4つ組と秘密鍵から番号を生成します。",
@@ -1102,5 +1111,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 123
+  "generatedCount": 124
 }
