@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-12",
+      "category": "GitHub/Gitトリビア",
+      "fact": "Gitはリポジトリ最上位の .mailmap ファイルで、コミットの作者名やメールアドレスを正規の名前とアドレスに対応づけられます。同じ人が複数の名前やアドレスでコミットした履歴も、git shortlog や git log で一人にまとめて表示できます。",
+      "joke": "マップで作者を一つにしたら、まっぷたつだった履歴が元に戻った。",
+      "sourceUrl": "https://git-scm.com/docs/gitmailmap",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7651366075",
+      "createdAt": "2026-12-12T12:13:09Z"
+    },
+    {
       "date": "2026-12-11",
       "category": "GitHub/Gitトリビア",
       "fact": "git rev-parse --show-prefix は、サブディレクトリから実行したときに、トップレベルディレクトリから見た現在のディレクトリの相対パスを表示します。--show-cdup は逆に、トップレベルへ戻るための ../ の並びを表示します。",
@@ -1111,5 +1120,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 124
+  "generatedCount": 125
 }
