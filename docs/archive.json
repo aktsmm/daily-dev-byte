@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-13",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 9293によると、TCPのSilly Window Syndromeは、小さなウィンドウ更新や小さなデータ送信が繰り返され、通信性能が極端に低下してしまう安定したパターンです。これを避けるための回避アルゴリズムが定められています。",
+      "joke": "ウィンドウの小ささに、窓が惑いました。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7670149158",
+      "createdAt": "2026-12-13T09:58:05Z"
+    },
+    {
       "date": "2026-12-12",
       "category": "GitHub/Gitトリビア",
       "fact": "Gitはリポジトリ最上位の .mailmap ファイルで、コミットの作者名やメールアドレスを正規の名前とアドレスに対応づけられます。同じ人が複数の名前やアドレスでコミットした履歴も、git shortlog や git log で一人にまとめて表示できます。",
@@ -1120,5 +1129,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 125
+  "generatedCount": 126
 }
