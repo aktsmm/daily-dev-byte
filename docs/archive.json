@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-14",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 7465は2015年2月に公開された文書で、TLSでのRC4暗号スイートの使用を禁止しています。クライアントはClientHelloにRC4暗号スイートを含めてはならず、サーバーも提示されてもRC4暗号スイートを選択してはならないと定めています。",
+      "joke": "RC4を使おうとしたら、「シーッ、ダメ\\!」と止められた。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc7465.txt",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7695630789",
+      "createdAt": "2026-12-14T10:32:33Z"
+    },
+    {
       "date": "2026-12-13",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 9293によると、TCPのSilly Window Syndromeは、小さなウィンドウ更新や小さなデータ送信が繰り返され、通信性能が極端に低下してしまう安定したパターンです。これを避けるための回避アルゴリズムが定められています。",
@@ -1129,5 +1138,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 126
+  "generatedCount": 127
 }
