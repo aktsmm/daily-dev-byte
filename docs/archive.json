@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-16",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 6520は、TLSとDTLSにハートビート拡張を追加する仕様です。ハートビートは接続の生存確認に使われ、受信したHeartbeatMessageのpayload_lengthが大きすぎる場合は、そのメッセージを黙って破棄しなければならないと定められています。",
+      "joke": "メッセージを破棄されて、ハキハキ話せなくなった。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc6520.html",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7741989050",
+      "createdAt": "2026-12-15T16:28:44Z"
+    },
+    {
       "date": "2026-12-14",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 7465は2015年2月に公開された文書で、TLSでのRC4暗号スイートの使用を禁止しています。クライアントはClientHelloにRC4暗号スイートを含めてはならず、サーバーも提示されてもRC4暗号スイートを選択してはならないと定めています。",
@@ -1138,5 +1147,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 127
+  "generatedCount": 128
 }
