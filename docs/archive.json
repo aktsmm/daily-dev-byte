@@ -5,6 +5,15 @@
     {
       "date": "2026-12-16",
       "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 6528は、TCPの初期シーケンス番号が予測可能だとなりすましの接続を許してしまう問題を扱う文書です。1985年にモリスが示した攻撃への対策として、接続ごとに推測しにくい初期値を生成する方法を示しています。",
+      "joke": "初期値を当てられて、ショッキングな一日だった。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc6528.html",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7766877214",
+      "createdAt": "2026-12-16T10:09:09Z"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 6520は、TLSとDTLSにハートビート拡張を追加する仕様です。ハートビートは接続の生存確認に使われ、受信したHeartbeatMessageのpayload_lengthが大きすぎる場合は、そのメッセージを黙って破棄しなければならないと定められています。",
       "joke": "メッセージを破棄されて、ハキハキ話せなくなった。",
       "sourceUrl": "https://www.rfc-editor.org/rfc/rfc6520.html",
@@ -1147,5 +1156,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 128
+  "generatedCount": 129
 }
