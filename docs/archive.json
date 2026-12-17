@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-17",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 1337は、1992年5月発行のTCP「TIME-WAIT暗殺」の危険を解説する文書です。古い重複セグメントのRSTで接続が壊れる問題を示し、TIME-WAIT状態ではRSTを無視する対策を提案しています。",
+      "joke": "ウェイト状態が長引いて、ウェイトが気になってきた。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc1337.txt",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7793540539",
+      "createdAt": "2026-12-17T03:04:56Z"
+    },
+    {
       "date": "2026-12-16",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 6528は、TCPの初期シーケンス番号が予測可能だとなりすましの接続を許してしまう問題を扱う文書です。1985年にモリスが示した攻撃への対策として、接続ごとに推測しにくい初期値を生成する方法を示しています。",
@@ -1156,5 +1165,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 129
+  "generatedCount": 130
 }
