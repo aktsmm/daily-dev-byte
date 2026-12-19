@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-19",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 1948は、攻撃者がTCPの初期シーケンス番号を推測し、信頼されたホストになりすます攻撃への対策を示した1996年5月の文書です。TCP実装の変更により、こうした推測攻撃の大半を防げると説明しています。",
+      "joke": "初期番号を読まれるなんて、しょっぱなからしょっぱい話だ。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc1948.txt",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7858862080",
+      "createdAt": "2026-12-19T01:59:02Z"
+    },
+    {
       "date": "2026-12-18",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 7568は2015年6月に公開され、SSLv3を使ってはならない(MUST NOT)と定めています。TLSからSSLv3へのネゴシエーションも許されず、CBCモードの欠陥やPOODLE攻撃が背景として挙げられています。",
@@ -1174,5 +1183,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 131
+  "generatedCount": 132
 }
