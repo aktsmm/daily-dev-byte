@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-20",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 9293によると、Silly Window Syndromeは、ウィンドウが小さく少しずつ動くことで極端にTCPの性能が落ちる現象です。対策として送信側と受信側の双方にSWS回避アルゴリズムがあり、Nagleアルゴリズムと補完し合います。",
+      "joke": "小さい窓で通信すると、まどろっこしい。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7878467877",
+      "createdAt": "2026-12-20T01:44:52Z"
+    },
+    {
       "date": "2026-12-19",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 1948は、攻撃者がTCPの初期シーケンス番号を推測し、信頼されたホストになりすます攻撃への対策を示した1996年5月の文書です。TCP実装の変更により、こうした推測攻撃の大半を防げると説明しています。",
@@ -1183,5 +1192,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 132
+  "generatedCount": 133
 }
