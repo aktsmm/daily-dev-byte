@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-21",
+      "category": "GitHub/Gitトリビア",
+      "fact": "git gc --auto は、緩いオブジェクトが約6700個を超えるとパックにまとめます。この閾値は gc.auto で変更でき、0にすると自動パックだけでなく、他の自動判定もまとめて無効になります。",
+      "joke": "緩いオブジェクトが6700個もあるなんて、ろくでもない数だ。",
+      "sourceUrl": "https://git-scm.com/docs/git-gc",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7899042094",
+      "createdAt": "2026-12-21T01:53:13Z"
+    },
+    {
       "date": "2026-12-20",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 9293によると、Silly Window Syndromeは、ウィンドウが小さく少しずつ動くことで極端にTCPの性能が落ちる現象です。対策として送信側と受信側の双方にSWS回避アルゴリズムがあり、Nagleアルゴリズムと補完し合います。",
@@ -1192,5 +1201,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 133
+  "generatedCount": 134
 }
