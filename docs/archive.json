@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-22",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、1955年12月22日、ローマで「FINAC」が落成しました。FINACはイタリアに置かれたMark I\\*で、マンチェスターのMark Iの商用版にあたる機械です。英フェランティ社が、ユネスコの国際計算センター向けに製造しました。",
+      "joke": "計算機のおもてなしが、まさにイタリア尽くせりだ。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/22/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7936096938",
+      "createdAt": "2026-12-22T03:44:57Z"
+    },
+    {
       "date": "2026-12-21",
       "category": "GitHub/Gitトリビア",
       "fact": "git gc --auto は、緩いオブジェクトが約6700個を超えるとパックにまとめます。この閾値は gc.auto で変更でき、0にすると自動パックだけでなく、他の自動判定もまとめて無効になります。",
@@ -1201,5 +1210,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 134
+  "generatedCount": 135
 }
