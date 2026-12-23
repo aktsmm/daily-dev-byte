@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-23",
+      "category": "今日にまつわるIT史",
+      "fact": "1947年12月23日、ベル研究所のバーディーンとブラッテンは、点接触型トランジスタを研究所の幹部に実演しました。ゲルマニウム片に金の接点2つを近接させた素子で、同月16日には入力信号を最大100倍に増幅していました。ショックレーはこれを「素晴らしいクリスマスプレゼント」と評しています。",
+      "joke": "ベル研の実演成功に、祝福のベルが鳴った。",
+      "sourceUrl": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-7977406999",
+      "createdAt": "2026-12-23T03:08:11Z"
+    },
+    {
       "date": "2026-12-22",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、1955年12月22日、ローマで「FINAC」が落成しました。FINACはイタリアに置かれたMark I\\*で、マンチェスターのMark Iの商用版にあたる機械です。英フェランティ社が、ユネスコの国際計算センター向けに製造しました。",
@@ -1210,5 +1219,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 135
+  "generatedCount": 136
 }
