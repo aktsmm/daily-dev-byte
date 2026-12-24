@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-24",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館は2002年12月24日の出来事として、Sun Microsystemsが独占禁止法訴訟で大きな勝利を収め、Microsoftが控訴を表明したことを紹介しています。連邦判事はMicrosoftに、WindowsでSunのJavaを配布するよう命じました。",
+      "joke": "控訴の話は難しすぎるので、酵素で消化したい。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/24/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8018502984",
+      "createdAt": "2026-12-24T03:04:41Z"
+    },
+    {
       "date": "2026-12-23",
       "category": "今日にまつわるIT史",
       "fact": "1947年12月23日、ベル研究所のバーディーンとブラッテンは、点接触型トランジスタを研究所の幹部に実演しました。ゲルマニウム片に金の接点2つを近接させた素子で、同月16日には入力信号を最大100倍に増幅していました。ショックレーはこれを「素晴らしいクリスマスプレゼント」と評しています。",
@@ -1219,5 +1228,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 136
+  "generatedCount": 137
 }
