@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-25",
+      "category": "GitHub/Gitトリビア",
+      "fact": "Gitには、打ち間違えたコマンドに似た有効な候補を1つに特定できた場合の動作を選ぶ設定 help.autoCorrect があります。既定では候補を表示するだけですが、prompt なら実行前に確認を求め、20を指定すると0.1秒単位と解釈して2秒後に自動実行します。",
+      "joke": "誤字を直していたら、もう五時だ。",
+      "sourceUrl": "https://git-scm.com/docs/git-config",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8054050295",
+      "createdAt": "2026-12-25T02:58:12Z"
+    },
+    {
       "date": "2026-12-24",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館は2002年12月24日の出来事として、Sun Microsystemsが独占禁止法訴訟で大きな勝利を収め、Microsoftが控訴を表明したことを紹介しています。連邦判事はMicrosoftに、WindowsでSunのJavaを配布するよう命じました。",
@@ -1228,5 +1237,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 137
+  "generatedCount": 138
 }
