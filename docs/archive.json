@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-26",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、1982年12月26日、米Time誌の編集者は恒例の「Man of the Year(今年の人)」に代えて、パーソナルコンピュータを「Machine of the Year」に選びました。米大統領らを抑え、機械がその年の顔になったのです。",
+      "joke": "機械が今年の顔に選ばれるとは、奇怪な話だ。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/26/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8082840558",
+      "createdAt": "2026-12-26T02:50:08Z"
+    },
+    {
       "date": "2026-12-25",
       "category": "GitHub/Gitトリビア",
       "fact": "Gitには、打ち間違えたコマンドに似た有効な候補を1つに特定できた場合の動作を選ぶ設定 help.autoCorrect があります。既定では候補を表示するだけですが、prompt なら実行前に確認を求め、20を指定すると0.1秒単位と解釈して2秒後に自動実行します。",
@@ -1237,5 +1246,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 138
+  "generatedCount": 139
 }
