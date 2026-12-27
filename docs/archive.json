@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-27",
+      "category": "有名なバグ/障害/失敗談",
+      "fact": "RFC 1123は、TFTPの「魔法使いの弟子症候群」と呼ばれる重大なバグを解説しています。遅延で生じた重複パケットに互いが応じ続けると、途中で失われない限り、以降のデータが二重に送られます。対策として、送信側は重複ACKを受けても現在のDATAを再送してはいけません。",
+      "joke": "重複ACKの嵐に、あっけにとられた。",
+      "sourceUrl": "https://www.rfc-editor.org/rfc/rfc1123.txt",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8109673383",
+      "createdAt": "2026-12-27T02:20:14Z"
+    },
+    {
       "date": "2026-12-26",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、1982年12月26日、米Time誌の編集者は恒例の「Man of the Year(今年の人)」に代えて、パーソナルコンピュータを「Machine of the Year」に選びました。米大統領らを抑え、機械がその年の顔になったのです。",
@@ -1246,5 +1255,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 139
+  "generatedCount": 140
 }
