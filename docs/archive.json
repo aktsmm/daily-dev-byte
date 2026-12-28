@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-28",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館によると、ジョン・フォン・ノイマンは1903年12月28日にハンガリーのブダペストで生まれました。「EDVACに関する報告書の第一草稿」で知られ、ノイマン型の設計はプログラムとデータを共通のメモリに格納する方式を標準化し、後のコンピュータの手本となりました。",
+      "joke": "草稿を読み返して、そうこうするうちに朝になった。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/28/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8137034669",
+      "createdAt": "2026-12-28T02:43:25Z"
+    },
+    {
       "date": "2026-12-27",
       "category": "有名なバグ/障害/失敗談",
       "fact": "RFC 1123は、TFTPの「魔法使いの弟子症候群」と呼ばれる重大なバグを解説しています。遅延で生じた重複パケットに互いが応じ続けると、途中で失われない限り、以降のデータが二重に送られます。対策として、送信側は重複ACKを受けても現在のDATAを再送してはいけません。",
@@ -1255,5 +1264,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 140
+  "generatedCount": 141
 }
