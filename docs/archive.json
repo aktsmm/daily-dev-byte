@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-30",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、2004年12月30日、SNSのFacebookで100万人目の利用者が登録しました。当初は米国の大学生向けの非公開ネットワークとして構想されましたが、若者を中心に幅広い層へ急速に広がり、2012年末にはアクティブ利用者が10億人を超えました。",
+      "joke": "友達申請が届いて、神聖な気持ちになった。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/30/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8208449242",
+      "createdAt": "2026-12-30T03:19:03Z"
+    },
+    {
       "date": "2026-12-29",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、1939年12月29日、ウィリアム・ショックレーは真空管を半導体で置き換えられるはずだと研究ノートに記しました。8年後の1947年には、ベル研究所で彼とブラッテン、バーディーンが点接触型トランジスタの試験に成功したとされています。",
@@ -1273,5 +1282,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 142
+  "generatedCount": 143
 }
