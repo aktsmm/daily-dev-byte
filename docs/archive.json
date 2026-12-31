@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2026-12-31",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録では、1976年12月31日、スタンフォード大学でルームメイトだったハリー・ガーランドとロジャー・メレンのマイコン企業CROMEMCOが法人化されました。社名は2人が暮らした学生寮Crothers Memorialと、会社を表すCOに由来します。",
+      "joke": "寮で生まれた会社は、夢の量が違う。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/december/31/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8243044542",
+      "createdAt": "2026-12-31T03:29:35Z"
+    },
+    {
       "date": "2026-12-30",
       "category": "今日にまつわるIT史",
       "fact": "コンピュータ歴史博物館の記録によると、2004年12月30日、SNSのFacebookで100万人目の利用者が登録しました。当初は米国の大学生向けの非公開ネットワークとして構想されましたが、若者を中心に幅広い層へ急速に広がり、2012年末にはアクティブ利用者が10億人を超えました。",
@@ -1282,5 +1291,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 143
+  "generatedCount": 144
 }
