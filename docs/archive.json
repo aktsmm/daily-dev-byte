@@ -3,6 +3,15 @@
   "state": "ready",
   "entries": [
     {
+      "date": "2027-01-02",
+      "category": "今日にまつわるIT史",
+      "fact": "コンピュータ歴史博物館の記録によると、1975年1月2日、ビル・ゲイツとポール・アレンはAltair 8800を製造するMITS社に手紙を書き、同機向けBASICの提供を申し出ました。このBASICの契約では、2人が初めて自らを「Micro-Soft」という会社名で称しています。",
+      "joke": "MITSへの手紙は、きっちり三つ折り。",
+      "sourceUrl": "https://www.computerhistory.org/tdih/january/2/",
+      "commentUrl": "https://github.com/aktsmm/daily-dev-byte/issues/1#issuecomment-8297501117",
+      "createdAt": "2027-01-02T03:08:38Z"
+    },
+    {
       "date": "2027-01-01",
       "category": "今日にまつわるIT史",
       "fact": "1981年11月のRFC 801は、ARPANETの通信方式をNCPからTCP/IPへ移す計画書です。完全な切り替えの目標日は1983年の元日でした。移行中は両方式に対応する中継ホストが、Telnet・FTP・メールについて、NCP専用とTCP専用のホスト間を橋渡しする計画でした。",
@@ -1300,5 +1309,5 @@
     }
   ],
   "invalidCount": 1,
-  "generatedCount": 145
+  "generatedCount": 146
 }
